@@ -1,8 +1,8 @@
-# 💊 Pillio
+# 💊 Pillbox
 
 **Твоя аптечка — всегда под контролем.**
 
-Pillio — цифровой органайзер домашней аптечки, который помогает управлять лекарствами, контролировать сроки годности, отслеживать запасы и организовывать расписание приёма препаратов.
+Pillbox — цифровой органайзер домашней аптечки, который помогает управлять лекарствами, контролировать сроки годности, отслеживать запасы и организовывать расписание приёма препаратов.
 
 ## ✨ Возможности
 
@@ -22,7 +22,7 @@ React · TypeScript · Vite · Zustand · Dexie.js · React Router · React Hook
 
 ```bash
 git clone <repository-url>
-cd pillio
+cd pillbox
 npm install
 npm run dev
 ```
@@ -33,4 +33,4 @@ npm run dev
 
 ---
 
-**Pillio — Keep your medicine organized.** 💚
+**Pillbox — Keep your medicine organized.** 💚
