@@ -1,42 +1,43 @@
 import styled from 'styled-components';
-import { Menubar, Menu } from '@base-ui/react';
+import { NavLink } from 'react-router-dom';
 
-export const StyledHeader = styled(Menubar)`
+export const StyledHeader = styled.header`
+  background: var(--color-primary);
+  color: white;
+`;
+
+export const HeaderContainer = styled.div`
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px;
-  background: var(--color-primary);
-  color: var(--color-background);
 `;
 
-
-export const MenuRoot = styled(Menu.Root)`
-    display: flex;
-    gap: 24px;
-
+export const Navigation = styled.nav`
+  display: flex;
+  align-items: center;
+  gap: 8px;
 `;
 
+export const StyledLink = styled(NavLink)`
+  padding: 10px 14px;
+  border-radius: 8px;
 
-export const MenuRootContainer = styled.div`
-    display: flex;
-    gap: 4px;
-
-`;
-
-export const MenuItem = styled(Menu.Item)`
-  padding: 8px 10px;
-  border-radius: 5px;
-  cursor: pointer;
+  color: white;
+  text-decoration: none;
   font-family: var(--font-family);
-  transition: background 0.3s ease, color 0.3s ease;
 
-  &[data-highlighted] {
-    background: #f1f1f1;
-  }
+  transition: background 0.2s ease;
 
   &:hover {
-    background: var(--color-primary-light);
-    color: var(--color-text);
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  &.active {
+    background: rgba(255, 255, 255, 0.2);
   }
 `;

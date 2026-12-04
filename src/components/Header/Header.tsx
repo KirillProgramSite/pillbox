@@ -2,29 +2,29 @@ import { Link } from 'react-router-dom';
 import logo from '../../../public/icon.png';
 
 import {
-    StyledHeader,
-    MenuItem,
-    MenuRoot,
-    MenuRootContainer,
+  StyledHeader,
+  HeaderContainer,
+  Navigation,
+  StyledLink,
 } from './Header.styled';
 
 const Header = () => {
-    return (
-        <StyledHeader>
-            <a href="/">
-                <img src={logo} width="50" alt="Logo" />
-            </a>
+  return (
+    <StyledHeader>
+      <HeaderContainer>
+        <Link to="/">
+          <img src={logo} width="44" alt="Pillio" />
+        </Link>
 
-            <MenuRoot>
-                <MenuRootContainer>
-                    <MenuItem><Link to="/">Главная</Link></MenuItem>
-                    <MenuItem><Link to="/pillbox">Моя аптечка</Link></MenuItem>
-                    <MenuItem><Link to="/schedule">Расписание</Link></MenuItem>
-                    <MenuItem><Link to="/history">История</Link></MenuItem>
-                </MenuRootContainer>
-            </MenuRoot>
-        </StyledHeader>
-    );
+        <Navigation>
+          <StyledLink to="/" end>Главная</StyledLink>
+          <StyledLink to="/pillbox">Моя аптечка</StyledLink>
+          <StyledLink to="/schedule">Расписание</StyledLink>
+          <StyledLink to="/history">История</StyledLink>
+        </Navigation>
+      </HeaderContainer>
+    </StyledHeader>
+  );
 };
 
 export default Header;
