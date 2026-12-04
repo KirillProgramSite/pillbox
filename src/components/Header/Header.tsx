@@ -17,7 +17,7 @@ const Header = () => {
         </Link>
 
         <Navigation>
-          <StyledLink to="/" end>Главная</StyledLink>
+          <StyledLink to="/">Главная</StyledLink>
           <StyledLink to="/pillbox">Моя аптечка</StyledLink>
           <StyledLink to="/schedule">Расписание</StyledLink>
           <StyledLink to="/history">История</StyledLink>

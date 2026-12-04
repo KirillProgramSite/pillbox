@@ -1,3 +1,4 @@
+import AddPillModal from "../components/AddPillModal/AddPillModal";
 import MedicineCard from "../components/MedicineCard/MedicineCard";
 import { usePillboxStore } from "../store/usePillboxStore";
 
@@ -118,6 +119,7 @@ const Pillbox = () => {
     return (
         <>
             <h1 style={{marginBottom: "1rem", marginTop: "1rem"}}>Моя аптечка</h1>
+            <AddPillModal />
             {pillbox.map((medicine) => (
                 <MedicineCard key={medicine.id} medicine={medicine} />
             ))}
