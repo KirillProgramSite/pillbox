@@ -6,9 +6,12 @@ import "./style/reset.css"
 import "./style/var.css"
 import { RouterProvider } from 'react-router-dom'
 import router from './router/index.tsx'
+import AuthProvider from './components/AuthProvider/AuthProvider.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <AuthProvider>
+       <RouterProvider router={router} />
+    </AuthProvider>
   </StrictMode>,
 )
