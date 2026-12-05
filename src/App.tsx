@@ -1,19 +1,8 @@
-import { Outlet } from "react-router-dom";
-import Header from "./components/Header/Header";
-import Footer from "./components/Footer/Footer";
+import { RouterProvider } from "react-router-dom";
+import router from "./router";
 
 const App = () => {
-  return (
-    <>
-      <Header />
-
-      <main className="container">
-        <Outlet />
-      </main>
-
-      <Footer />
-    </>
-  );
+  return <RouterProvider router={router} />;
 }
 
 export default App;

@@ -4,14 +4,14 @@ import './index.css'
 import "./style/global.css"
 import "./style/reset.css"
 import "./style/var.css"
-import { RouterProvider } from 'react-router-dom'
-import router from './router/index.tsx'
-import AuthProvider from './components/AuthProvider/AuthProvider.tsx'
+import App from './App.tsx'
+
+import { useAuthStore } from './store/useAuthStore';
+
+useAuthStore.getState().init();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <AuthProvider>
-       <RouterProvider router={router} />
-    </AuthProvider>
+    <App />
   </StrictMode>,
 )
